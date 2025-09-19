@@ -1,0 +1,188 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+}
+body{
+    background-image:linear-gradient(to left, rgb(143, 143, 107),rgb(175, 150, 105),rgb(247, 56, 87));
+}
+
+/* navgation bar*/
+nav{
+    
+    height: 90px;
+    width: 100vh;
+     display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    background-image:linear-gradient(to left, rgb(143, 143, 107),rgb(175, 150, 105),rgb(247, 56, 87));
+}
+.lo,.sea,#memu{
+    
+    height: 100%;
+    width: 50%;
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+}
+.lo{
+    
+    height: 360px;
+    width: 400px;
+      
+}
+#mmm{
+    height: 120px;
+    width: 240px; ;
+}
+.sea{
+    
+    mix-blend-mode: multiply;
+}
+#h,#a,#p,#b{
+    color:greenyellow;
+}
+a{
+ color: rgb(52, 49, 55); 
+ text-decoration: none;
+}
+a:hover{
+    color: rgb(77, 61, 61);
+       
+}
+img{
+    height:90px;
+    width: 600px;
+     mix-blend-mode: multiply;
+}
+nav{
+    min-height: 100%;
+    width: 100%;
+}
+  /* section bar
+       part 2*/
+section{
+    
+    height: 600px;
+    display: flex;
+
+
+
+}
+#id1,#id2{
+    
+   height: 100%;
+   width: 50%;
+}
+
+
+#id3,#id4{
+   
+ height: 330px; 
+ display:flex;
+    justify-content:space-evenly;
+    align-items:center; 
+    box-shadow: 10px red ;
+
+     
+}
+
+#mahesh,#ntr,#ram{
+    
+    height: 200px;
+    width: 200px;
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center; 
+   
+   
+    
+    
+}
+#pawan,#prabhs,#allu{
+    
+    height: 200px;
+    width: 200px;
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center; 
+    
+    
+}
+#id5,#id6,#id7,#id8,#id9,#id0{
+    height: 205px;
+    width: 200px;
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center; 
+     border-radius:30px;
+    
+    
+}
+
+/* video section
+      part 1*/
+video{
+    
+    height: 100%;
+    width: 100%;
+
+    
+}
+
+/* aside section */
+aside{
+    
+    height: 600px;
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+}
+aside div{
+    
+    height: 350px;
+    width: 250px;
+     display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    
+    
+    border-radius: 10%;
+    background-image: linear-gradient(rgb(218, 218, 242),rgb(128, 170, 128),rgb(147, 118, 118));    
+}    
+#g,#t,#k{
+    height: 330px;
+    width: 240px;
+    
+    transition: all 0.6s; 
+}
+#k:hover{
+    height:99%;
+    width: 90%;
+}
+#g:hover{
+    height:99%;
+    width: 90%;
+}
+#t:hover{
+    height:99%;
+    width: 90%;
+}
+ /* footer section */
+footer{
+    
+    height: 100px; 
+    display:flex;
+    justify-content:space-evenly;
+    align-items: center;
+    
+}
+img{
+    
+   height: 50px; 
+   width: 16%;
+    mix-blend-mode: multiply;
+    
+}
+
+
+
